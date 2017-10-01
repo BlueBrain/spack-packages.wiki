@@ -26,12 +26,12 @@ module load env-knl
 module load intel/pe-xe-2017--binary
 module load intelmpi/2017--binary
 
-spack install --dirty -v neurodamus@hippocampus +compile ^neuron@develop -python +knl +cross-compile
+spack install --dirty -v neurodamus@hippocampus +special ^neuron@develop -python +cross-compile
 
 
 # if python enabled
 module load python/2.7.12
-spack install --dirty -v neurodamus@hippocampus +compile ^neuron@develop +python +knl +cross-compile
+spack install --dirty -v neurodamus@hippocampus +special ^neuron@develop +python +cross-compile
 ```
 
 In order to test :
@@ -63,3 +63,5 @@ cd /marconi_work/HBP_CDP2_it/pkumbhar/60N_68n
 
 mpirun special -mpi -NFRAME 1000 $HOC_LIBRARY_PATH/initWithMemStats.hoc
 ```
+
+> P.S. For KNL we should add `+knl` variant to NEURON
