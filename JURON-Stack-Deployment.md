@@ -36,7 +36,13 @@ spack repo add --scope site ./spack-packages
 mkdir -p $HOME/.spack/linux
 cp spack-packages/sysconfigs/juron/*  $HOME/.spack/linux/
 
-spack spec -I neurodamus@master +compile ^neuron@master +python
-spack install --dirty  neurodamus@master +compile ^neuron@develop +python
+# XL compiler can't build shared library
+spack spec -I neurodamus@master +special %xl ^neuron@master +python -shared
+spack install --dirty  neurodamus@master +special %xl ^neuron@develop +python -shared
+
+# use gcc to build shared library
+spack spec -I neurodamus@master +special %gcc ^neuron@master +python +shared
+spack install --dirty  neurodamus@master +special %gcc ^neuron@develop +python +shared
+
 ```
 
