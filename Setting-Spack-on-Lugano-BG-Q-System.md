@@ -10,7 +10,7 @@ mkdir -p $HOME/spack_home
 cd $HOME/spack_home
 
 git clone https://github.com/pramodskumbhar/spack.git
-git clone https://github.com/pramodskumbhar/spack-packages.git
+git clone https://github.com/pramodskumbhar/spack-packages.git -b lugano_sysconfigs
 
 # add bap package repository
 source spack/share/spack/setup-env.sh
