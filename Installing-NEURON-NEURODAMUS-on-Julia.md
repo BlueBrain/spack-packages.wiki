@@ -33,8 +33,8 @@ source $SPACK_ROOT/share/spack/setup-env.sh
 
 spack repo add --scope site ./spack-packages
 
-mkdir -p $HOME/.spack/linux
-cp spack-packages/sysconfigs/julia/*  $HOME/.spack/linux/
+mkdir -p  $SPACK_ROOT/etc/spack/defaults/linux/
+cp spack-packages/sysconfigs/julia/*  $SPACK_ROOT/etc/spack/defaults/linux/
 
 # Intel compiler
 spack spec -I neurodamus@hippocampus +special %intel ^neuron@master +python +shared
