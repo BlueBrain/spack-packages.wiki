@@ -16,9 +16,6 @@ clean up:
 spack uninstall --all -R neuron
 ```
 
-in ~/tmp:
-git clone ssh://bbpcode.epfl.ch/user/kumbhar/nrnperfbench
-
 ### 1) GPU target
 
 ```
@@ -43,6 +40,11 @@ spack install -v coreneuron@perfmodels +knl %intel
 
 Test Generation
 ---
+in ~/tmp:
+
+```
+git clone ssh://bbpcode.epfl.ch/user/kumbhar/nrnperfbench
+```
 
 ```
 cd ~/tmp/nrnperfbench
