@@ -30,8 +30,8 @@ spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron %pgi
 ### 2) Intel target
 
 ```
-spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron %intel
-spack install -v coreneuron@perfmodels %intel
+spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron %intel ^intelmpi
+spack install -v coreneuron@perfmodels %intel ^intelmpi
 ```
 
 ### 2) Intel KNL target
