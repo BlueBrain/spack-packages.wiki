@@ -34,9 +34,14 @@ spack install -v coreneuron@perfmodels %intel ^intelmpi
 ### 3) Intel KNL target
 
 ```
-spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron +knl +cross-compile %intel ^reportinglib +static
+spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron +knl +cross-compile %intel
 spack install -v coreneuron@perfmodels +knl %intel
 ```
+or if intel compiler complains about dynamic libraries:
+```
+spack install -v neuronperfmodels@neuron ^neuron -shared +coreneuron +knl +cross-compile %intel ^reportinglib +static
+```
+
 
 Test Generation
 ---
