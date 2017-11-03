@@ -30,9 +30,15 @@ spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron %pgi
 ### 2) Intel target
 
 ```
-module load intel/icomposer-2017.0.098
 spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron %intel
 spack install -v coreneuron@perfmodels %intel
+```
+
+### 2) Intel KNL target
+
+```
+spack install -v neuronperfmodels@neuron ^neuron +shared +coreneuron +knl %intel
+spack install -v coreneuron@perfmodels +knl %intel
 ```
 
 Test Generation
