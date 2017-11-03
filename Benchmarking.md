@@ -57,5 +57,6 @@ bash /gpfs/bbp.cscs.ch/home/fouriaux/tmp/nrnperfbench/benchmark/2017-11-02-17_27
 
 Check Execution results
 ---
-
+```
 find . -name "*.log" | xargs grep Solve
+```
