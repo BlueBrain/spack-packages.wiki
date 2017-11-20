@@ -24,11 +24,9 @@ spack bootstrap
 
 #### Install MVAPICH2 and OSU Benchmark
 
+Install MVAPICH2 first and then sou benchmark dependent on MVAPICH2:
 ```
 spack install mvapich2 fabrics=mrail threads=multiple process_managers=hydra
-
-# sou micro benchmark dependent on above mvapich2
-
 spack install osu-micro-benchmarks ^mvapich2 fabrics=mrail threads=multiple process_managers=hydra
 ```
 
@@ -47,12 +45,6 @@ $ spack find -p
     mvapich2@2.2                /home/kumbhar/spack_home/install/cave/gcc-5.4.0/mvapich2-2.2-za6hj342
     osu-micro-benchmarks@5.3    /home/kumbhar/spack_home/install/cave/gcc-5.4.0/osu-micro-benchmarks-5.3-t5dixgk2
     tcl@8.6                     /usr
-
-# generated modules
-$ module avail
-
----------------------------------------- /home/kumbhar/spack_home/install/cave/tcl/linux-ubuntu16.04-x86_64 -----------------------------------------
-mvapich2/2.2-gcc-5.4.0             osu-micro-benchmarks/5.3-gcc-5.4.0
 ```
 
 #### Test Modules
