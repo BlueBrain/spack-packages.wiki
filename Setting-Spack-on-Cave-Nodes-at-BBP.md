@@ -68,7 +68,7 @@ mvapich2/2.2-gcc-5.4.0             osu-micro-benchmarks/5.3-gcc-5.4.0
 $ module load osu-micro-benchmarks/5.3-gcc-5.4.0
 Autoloading mvapich2/2.2-gcc-5.4.0
 
-# cave1 (same node)
+# on cave1 (same node)
 $ mpirun -n 2 $OSU_MICRO_BENCHMARKS_ROOT/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency_mt
 # OSU MPI Multi-threaded Latency Test v5.3
 # Size          Latency (us)
