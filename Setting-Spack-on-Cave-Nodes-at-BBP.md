@@ -7,6 +7,10 @@ mkdir -p $BASE_DIR && cd $BASE_DIR
 git clone https://github.com/pramodskumbhar/spack.git
 git clone https://github.com/pramodskumbhar/spack-packages.git
 
+# licenses for commercial components
+git clone ssh://bbpcode.epfl.ch/user/kumbhar/spack-licenses licenses
+cp -r licenses spack/etc/spack/
+
 source spack/share/spack/setup-env.sh
 
 # copy config files
