@@ -58,11 +58,11 @@ $ export MODULEPATH=/home/kumbhar/spack_home/install/cave/tcl/linux-ubuntu16.04-
 $ module avail
 
 ---------------------------------------- /home/kumbhar/spack_home/install/cave/tcl/linux-ubuntu16.04-x86_64 -----------------------------------------
-mvapich2/2.2-gcc-5.4.0             osu-micro-benchmarks/5.3-gcc-5.4.0
+osu-micro-benchmarks/5.3-gcc-5.4.0-mvapich-multiple         mvapich2/2.2-gcc-5.4.0-mrail-multiple
 
 
-$ module load osu-micro-benchmarks/5.3-gcc-5.4.0
-Autoloading mvapich2/2.2-gcc-5.4.0
+$ module load osu-micro-benchmarks/5.3-gcc-5.4.0-mvapich-multiple
+Autoloading mvapich2/2.2-gcc-5.4.0-mrail-multiple
 
 # on cave1 (same node)
 $ mpirun -n 2 $OSU_MICRO_BENCHMARKS_ROOT/libexec/osu-micro-benchmarks/mpi/pt2pt/osu_latency_mt
