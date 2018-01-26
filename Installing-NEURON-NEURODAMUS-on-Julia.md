@@ -24,8 +24,8 @@ set -x
 mkdir -p $HOME/HBP/julia
 cd $HOME/HBP/julia
 
-git clone --depth 1 https://github.com/pramodskumbhar/spack.git -b stable
-git clone --depth 1 https://github.com/pramodskumbhar/spack-packages.git -b stable
+git clone --depth 1 https://github.com/pramodskumbhar/spack.git -b develop
+git clone --depth 1 https://github.com/pramodskumbhar/spack-packages.git -b develop
 
 export SPACK_ROOT=`pwd`/spack
 export PATH=$SPACK_ROOT/bin:$PATH
@@ -37,6 +37,7 @@ mkdir -p  $SPACK_ROOT/etc/spack/defaults/linux/
 cp spack-packages/sysconfigs/julia/*  $SPACK_ROOT/etc/spack/defaults/linux/
 
 # Intel compiler
-spack spec -I neurodamus@hippocampus +special %intel ^neuron@master +python +shared
-spack install neurodamus@hippocampus +special %intel ^neuron@develop +python +shared
+spack spec -I neurodamus@hippocampus +special %intel ^neuron@develop +python +shared +cross-compile +knl
+spack install neurodamus@hippocampus +special %intel ^neuron@develop +python +shared +cross-compile +knl
 ```
+
