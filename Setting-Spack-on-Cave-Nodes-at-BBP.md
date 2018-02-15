@@ -4,7 +4,7 @@
 BASE_DIR=$HOME/workarena/systems/cave/software/sources
 mkdir -p $BASE_DIR && cd $BASE_DIR
 
-git clone https://github.com/pramodskumbhar/spack.git
+git clone https://github.com/pramodskumbhar/spack.git -b bbp5
 git clone https://github.com/pramodskumbhar/spack-packages.git
 
 # licenses for commercial components
